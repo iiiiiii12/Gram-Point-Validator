@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Z-Function Zero Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="intro-screen" class="glass-panel">
+        <h1>Gram-Point Zero Validator</h1>
+        <p>This tool is for checking sign changes in the Hardy-Z function to find non-trivial zeros on the critical line.</p>
+        <p>Uses the Intermediate Value Theorem to confirm if a zero exists between two points.</p>
+        <button id="btn-enter" onclick="switchView()">Enter</button>
+    </div>
+
+    <div id="main-app" class="glass-panel" style="display:none;">
+        <h1>Scanner</h1>
+        <div class="input-wrap">
+            <input type="text" id="t-min" placeholder="Start t value">
+            <input type="text" id="t-max" placeholder="End t value">
+        </div>
+        <button onclick="startAnalysis()">Run Scan</button>
+        <div id="terminal-log"></div>
+    </div>
+
+    <footer>
+        Made by Isija Anusara
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
